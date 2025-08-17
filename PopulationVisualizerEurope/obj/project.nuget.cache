@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "63lAT7m5H1U=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Samuel Is King\\Desktop\\universität\\C#\\WPF\\PopulationVisualizerEurope\\PopulationVisualizerEurope\\PopulationVisualizerEurope.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Samuel Is King\\.nuget\\packages\\oxyplot.core\\2.2.0\\oxyplot.core.2.2.0.nupkg.sha512",
+    "C:\\Users\\Samuel Is King\\.nuget\\packages\\oxyplot.wpf\\2.2.0\\oxyplot.wpf.2.2.0.nupkg.sha512",
+    "C:\\Users\\Samuel Is King\\.nuget\\packages\\oxyplot.wpf.shared\\2.2.0\\oxyplot.wpf.shared.2.2.0.nupkg.sha512"
+  ],
+  "logs": []
+}
